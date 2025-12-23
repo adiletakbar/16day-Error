@@ -1,0 +1,13 @@
+.wrapper {
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.card {
+  border-radius: 8px;
+  background-color: #1e293b;
+}

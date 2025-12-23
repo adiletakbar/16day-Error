@@ -1,0 +1,20 @@
+$primary-color: green;
+$text-color: white;
+
+.Button {
+    background-color: $primary-color;
+    color: $text-color;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.Button:hover {
+    background-color: darken($primary-color, 10%);
+}
+
+.Button:active {
+    background-color: darken($primary-color, 20%);
+}
